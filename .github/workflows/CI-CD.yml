@@ -28,6 +28,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install uv
+          uv lock
           uv sync --locked --extra llm
 
       - name: Run update script
